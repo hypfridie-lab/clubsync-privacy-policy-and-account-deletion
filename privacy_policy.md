@@ -69,4 +69,4 @@ effective when the updated policy is published.
 For privacy-related questions, contact:
 
 **Developer:** ClubSync\
-**Email:** your-email@example.com
+**Email:** ayusharyan.online@gmail.com
